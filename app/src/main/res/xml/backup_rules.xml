@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="localsend-identity.p12"/>
+    <exclude domain="file" path="localsend-identity.p12.bak"/>
+    <exclude domain="file" path="localsend-identity.p12.new"/>
+    <exclude domain="sharedpref" path="localsend_pins.xml"/>
+</full-backup-content>

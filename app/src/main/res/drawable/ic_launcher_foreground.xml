@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:pivotX="12"
+        android:pivotY="12"
+        android:scaleX="0.62"
+        android:scaleY="0.62">
+        <path
+            android:pathData="@string/icon_bell_path"
+            android:strokeColor="@android:color/white"
+            android:strokeLineJoin="round"
+            android:strokeWidth="2.1"/>
+        <path
+            android:pathData="@string/icon_hands_path"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="1.9"/>
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="@string/icon_clapper_path"/>
+    </group>
+</vector>

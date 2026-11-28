@@ -1,0 +1,49 @@
+# Android e Gradle
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Artefatos de distribuição e assinatura
+*.apk
+*.aab
+*.apks
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.p8
+*.pem
+*.key
+keystore.properties
+key.properties
+signing.properties
+
+# Credenciais, logs e dados exportados
+.env
+.env.*
+*.log
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+lembra-hora.json
+lembra-hora-backup*.json
+lembra_hora_backup*.json
+__pycache__/
+
+# Material local de desenvolvimento anterior à publicação
+/print/
+/PROMPT.md
+/app-relogio-lembretes.md
+/corrigir.md
+/corrigir1.txt

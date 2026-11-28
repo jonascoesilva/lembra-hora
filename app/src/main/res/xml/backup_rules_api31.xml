@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="localsend-identity.p12"/>
+        <exclude domain="file" path="localsend-identity.p12.bak"/>
+        <exclude domain="file" path="localsend-identity.p12.new"/>
+        <exclude domain="sharedpref" path="localsend_pins.xml"/>
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="localsend-identity.p12"/>
+        <exclude domain="file" path="localsend-identity.p12.bak"/>
+        <exclude domain="file" path="localsend-identity.p12.new"/>
+        <exclude domain="sharedpref" path="localsend_pins.xml"/>
+    </device-transfer>
+</data-extraction-rules>
