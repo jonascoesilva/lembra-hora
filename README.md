@@ -2,6 +2,10 @@
 
 Aplicativo Android de lembretes e alarmes. Crie lembretes com som personalizado e sincronize seus dados entre instalações do Lembra Hora na mesma rede local.
 
+[![Baixar APK v1.0](https://img.shields.io/badge/Baixar-APK%20v1.0-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jonascoesilva/lembra-hora/releases/download/v1.0/Lembra-Hora-v1.0.apk)
+
+[Notas da release](https://github.com/jonascoesilva/lembra-hora/releases/tag/v1.0) · [Checksum SHA-256](https://github.com/jonascoesilva/lembra-hora/releases/download/v1.0/Lembra-Hora-v1.0.apk.sha256)
+
 ## Funcionalidades
 
 - Lembretes com título, anotação, data e horário.
